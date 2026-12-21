@@ -1,0 +1,6 @@
+*build/*
+icons/*
+png_images/*
+cards/*
+*.ccls-cache/*
+*.json*
